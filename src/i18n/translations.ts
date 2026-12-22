@@ -221,17 +221,17 @@ export const SITE_IMAGES = {
   realCumpleCerro: '/assets/los-anturios/real_cumple_cerro.jpg',
   // Site-matched dishes & Fortín / Coapichapa / Ixtaczoquitlán views grounded in the real venue photos
   dishChilaquiles:
-    '/src/assets/images/anturios_chilaquiles_real_1797964478507.jpg',
+    '.../src/assets/images/anturios_chilaquiles_real_1797964478507.jpg',
   dishHuevos:
-    '/src/assets/images/anturios_huevos_picaditas_real_1797964483627.jpg',
+    '.../src/assets/images/anturios_huevos_picaditas_real_1797964483627.jpg',
   dishParrillada:
-    '/src/assets/images/anturios_parrillada_real_1797964483616.jpg',
+    '.../src/assets/images/anturios_parrillada_real_1797964483616.jpg',
   dishCafeTorito:
-    '/src/assets/images/anturios_cafe_torito_real_1797964482997.jpg',
+    '.../src/assets/images/anturios_cafe_torito_real_1797964482997.jpg',
   paraglidingCerro:
-    '/src/assets/images/anturios_parapente_cerro_real_1797964484120.jpg',
+    '.../src/assets/images/anturios_parapente_cerro_real_1797964484120.jpg',
   regionFortinCoapichapa:
-    '/src/assets/images/anturios_entorno_fortin_coapichapa_1797964483255.jpg',
+    '.../src/assets/images/anturios_entorno_fortin_coapichapa_1797964483255.jpg',
 } as const;
 
 export const DISH_IMAGES: Record<string, string> = {
