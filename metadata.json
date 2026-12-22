@@ -1,0 +1,6 @@
+{
+  "name": "Los Anturios — Restaurante Campestre & Parapente",
+  "description": "Propuesta web editorial para el restaurante campestre Los Anturios en Ixtaczoquitlán y Fortín de las Flores, Veracruz, con integración en vivo a Google Drive y Slides, vuelos en parapente y experiencia multilenguaje.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
