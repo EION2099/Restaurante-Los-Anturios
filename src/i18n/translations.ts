@@ -210,15 +210,15 @@ export const REAL_PLACE_DATA = {
 
 export const SITE_IMAGES = {
   // Real photographs extracted directly from the user's PDF
-  realGarden: '/assets/los-anturios/real_jardin.jpg',
-  realHost: '/assets/los-anturios/real_anfitriona.jpg',
-  realTerrace: '/assets/los-anturios/real_terraza.jpg',
-  realBench: '/assets/los-anturios/real_banca_jardin.jpg',
-  realFlowers: '/assets/los-anturios/real_flores.jpg',
-  realPalapaDining: '/assets/los-anturios/real_comedor_palapa.jpg',
-  realFacade: '/assets/los-anturios/real_fachada.jpg',
-  realParapenteJuan: '/assets/los-anturios/real_parapente_juanitofly.jpg',
-  realCumpleCerro: '/assets/los-anturios/real_cumple_cerro.jpg',
+  realGarden: './assets/los-anturios/real_jardin.jpg',
+  realHost: './assets/los-anturios/real_anfitriona.jpg',
+  realTerrace: './assets/los-anturios/real_terraza.jpg',
+  realBench: './assets/los-anturios/real_banca_jardin.jpg',
+  realFlowers: './assets/los-anturios/real_flores.jpg',
+  realPalapaDining: './assets/los-anturios/real_comedor_palapa.jpg',
+  realFacade: './assets/los-anturios/real_fachada.jpg',
+  realParapenteJuan: './assets/los-anturios/real_parapente_juanitofly.jpg',
+  realCumpleCerro: './assets/los-anturios/real_cumple_cerro.jpg',
   // Site-matched dishes & Fortín / Coapichapa / Ixtaczoquitlán views grounded in the real venue photos
   dishChilaquiles:
     '.../src/assets/images/anturios_chilaquiles_real_1797964478507.jpg',
